@@ -1,0 +1,23 @@
+# Private Wiki HTML (keep folder structure only)
+html/*
+!html/.gitkeep
+
+# Environment & Secret Files
+.env
+*.env
+!example.env
+*secret*
+*.htpasswd
+
+# Cryptographic Keys & Certificates
+*.key
+*.pub
+*.pem
+id_ed25519*
+id_rsa*
+
+# Databases & Runtime Logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
